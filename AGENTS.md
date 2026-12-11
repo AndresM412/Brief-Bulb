@@ -85,3 +85,6 @@ Skills instaladas (.agents/skills/):
    - Reemplazar `TargetHubPlaceholderView` con empresas objetivo, portales de carreras/búsqueda guardados (LinkedIn, Magneto, etc.) y creación rápida de postulaciones desde el directorio.
 4. **Escalado Post-Deploy (Fase futura / opcional)**:
    - Migrar `avatar_url` a Object Storage externo (ej. AWS S3 o Cloudflare R2) y configurar ejecución de Playwright contra entorno de staging/producción.
+
+
+   hi
